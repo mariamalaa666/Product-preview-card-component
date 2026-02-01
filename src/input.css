@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@theme {
+  --font-PlayfairDisplay: "Playfair Display", sans-serif;
+  --font-Montserrat: "Montserrat", sans-serif;
+  --font-Roboto: "Roboto", sans-serif;
+}
